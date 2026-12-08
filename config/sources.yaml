@@ -1,0 +1,36 @@
+sources:
+  copernicus_sentinel1:
+    name: Copernicus Sentinel-1
+    url: https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel1.html
+    access_method: CDSE OData or Catalog API; OAuth2 credentials required
+    licence_status: commercial terms require operator verification
+    attribution_text: Copernicus Sentinel data
+    commercial_use_verified: false
+  dma_ais:
+    name: Danish Maritime Authority AIS
+    url: https://www.dma.dk/safety-at-sea/navigational-information/ais-data
+    access_method: Public ZIP/CSV downloads at http://aisdata.ais.dk/
+    licence_status: unspecified; contact the data owner before commercial use
+    attribution_text: AIS data from the Danish Maritime Authority
+    commercial_use_verified: false
+  marinecadastre_ais:
+    name: MarineCadastre vessel traffic
+    url: https://hub.marinecadastre.gov/pages/vesseltraffic
+    access_method: Official MarineCadastre download
+    licence_status: verify current file terms before use
+    attribution_text: MarineCadastre vessel traffic data
+    commercial_use_verified: false
+  xview3_sar:
+    name: xView3-SAR
+    url: https://iuu.xview.us/
+    access_method: Official dataset site and DIUx-xView code
+    licence_status: unverified; check the current dataset terms
+    attribution_text: xView3-SAR dataset
+    commercial_use_verified: false
+  ls_ssdd:
+    name: LS-SSDD-v1.0
+    url: https://github.com/TianwenZhang0825/LS-SSDD-v1.0-OPEN
+    access_method: Official repository download links
+    licence_status: repository shows Apache-2.0; dataset terms remain unverified
+    attribution_text: LS-SSDD-v1.0 dataset
+    commercial_use_verified: false

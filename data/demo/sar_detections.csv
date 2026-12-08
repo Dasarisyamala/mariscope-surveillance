@@ -1,0 +1,6 @@
+detection_key,latitude,longitude,confidence,match_status,risk_score
+SAR-2048,13.842,80.318,0.94,unmatched,82
+SAR-2047,13.916,80.246,0.89,matched,24
+SAR-2046,13.774,80.441,0.91,unmatched,67
+SAR-2045,13.682,80.186,0.86,ambiguous,46
+SAR-2044,13.625,80.359,0.97,matched,12

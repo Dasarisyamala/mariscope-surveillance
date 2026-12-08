@@ -1,0 +1,6 @@
+# Optional pipeline dependencies. The fixture tests use only the Python standard library.
+pytest>=8.0
+pyyaml>=6.0
+pydantic>=2.0
+fastapi>=0.110
+uvicorn>=0.29
