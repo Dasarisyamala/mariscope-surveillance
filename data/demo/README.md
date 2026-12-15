@@ -19,5 +19,6 @@ python -c "from pathlib import Path; from src.datasets.ais import load_csv; reco
 ```
 
 Replace these fixtures only with data whose licence and attribution have been
-verified. Keep downloaded source files under `data/raw`, which is ignored by
-version control.
+verified. Keep downloaded source files under `data/raw`; commit them only when
+their terms permit sharing and they contain no credentials, personal or
+confidential information, or other restricted data.
