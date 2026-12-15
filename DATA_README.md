@@ -2,8 +2,12 @@
 
 The repository includes small, clearly labelled synthetic fixtures under
 `data/demo` so the dashboard and normalisation pipeline are reproducible.
-The project contains no real data. Real files must stay outside version
-control under `data/raw`, `data/interim`, and `data/processed`.
+The project contains no real data. Git no longer ignores files under
+`data/raw`, `data/interim`, and `data/processed`, so approved files can be
+shared with the team. Before committing any file, verify that its source terms
+permit sharing and that it contains no credentials, personal or confidential
+information, or other restricted data. Keep files that do not meet those
+requirements out of version control.
 
 The local `DATASETS` folder may contain research papers; PDF files are excluded
 from version control. It does not contain HRSID images or annotations. Dataset
@@ -41,9 +45,10 @@ No precision, recall, F1, mAP, match rate, or other evaluation number is claimed
 - For SAR-to-AIS matching, use SAR detections and AIS reports from overlapping
 	locations and acquisition times. A SAR-only training set is not a matched
 	evaluation set.
-- Keep downloaded originals under `data/raw/<dataset-name>/`. Do not replace
-	the synthetic demo files with real observations; the application and tests
-	currently use those fixtures.
+- Keep downloaded originals under `data/raw/<dataset-name>/`. Commit them only
+	when the source terms permit redistribution and the files meet the sharing
+	safety requirements above. Do not replace the synthetic demo files with real
+	observations; the application and tests currently use those fixtures.
 - The implemented AIS loader accepts CSV columns `vessel_id`, `timestamp_utc`,
 	`lat`, and `lon`; optional columns are `sog_kn`, `cog_deg`, `heading_deg`,
 	`nav_status`, and `ship_type`. Source-specific column mapping is not yet

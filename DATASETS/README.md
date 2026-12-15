@@ -30,9 +30,8 @@ not verified for the listed sources.
 
 ## Local layout
 
-Keep downloaded source archives and extracted files out of version control.
-Store originals without renaming or modifying them, then put any derived or
-normalized files in the corresponding staging folders:
+Store downloaded originals without renaming or modifying them, then put any
+derived or normalized files in the corresponding staging folders:
 
 ```text
 data/
@@ -42,6 +41,11 @@ data/
   interim/          # converted, clipped, or quality-checked data
   processed/        # model-ready or normalized outputs
 ```
+
+These folders are not ignored by Git. Commit source archives or derived files
+only when their terms permit sharing and they contain no credentials, personal
+or confidential information, or other restricted data. Otherwise, keep them
+out of version control.
 
 The AIS CSV loader currently requires `vessel_id`, `timestamp_utc`, `lat`, and
 `lon`. Optional columns are `sog_kn`, `cog_deg`, `heading_deg`, `nav_status`,
